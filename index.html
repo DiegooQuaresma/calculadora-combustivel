@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora: Etanol x Gasolina</title>
+
+
+    <!--Ligacação entre HTML e CSS-->
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <div class="principal">
+
+        <img src="img/imagem.jpg" alt="Imagem de um carro sendo abastecido">
+
+        <div class="conteudo">
+            <h1>Etanol x Gasolina</h1>
+            <p>
+                Se o preço do etanol for até 70% do preço da Gasolina,
+                ele será uma opção mais vantajosa.
+            </p>
+
+           
+            <form onsubmit="calcularCombustivel(event)">
+
+                <label for="gasolina">Preço da Gasolina</label><br>
+                <input type="number" step="0.01" id="gasolina" required><br>
+
+                <label for="etanol">Preço da Etanol</label><br>
+                <input type="number" step="0.01" id="etanol" required><br>
+
+                <button>Calcular</button>
+
+
+            </form>
+            <div id="resposta"></div>
+        </div>
+    </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
